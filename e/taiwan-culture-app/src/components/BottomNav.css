@@ -1,0 +1,66 @@
+/* ===== BOTTOM NAV ===== */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  /* Height: nav area + safe bottom */
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  z-index: 200;
+  background: var(--bg-glass);
+  backdrop-filter: blur(24px) saturate(1.2);
+  -webkit-backdrop-filter: blur(24px) saturate(1.2);
+  border-top: 1px solid var(--border-glass);
+}
+
+.nav-items {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: var(--nav-height);
+  padding: 0 12px;
+}
+
+.nav-items li {
+  flex: 1;
+}
+
+.nav-link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 8px 0;
+  color: var(--text-secondary);
+  transition: all 0.25s ease;
+  border-radius: var(--radius-md);
+  gap: 4px;
+}
+
+.nav-link:active {
+  transform: scale(0.94);
+}
+
+.nav-label {
+  font-size: 0.62rem;
+  font-weight: 500;
+  transition: all 0.25s ease;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.nav-link.active {
+  color: var(--text-primary);
+}
+
+.nav-link.active .nav-label {
+  font-weight: 700;
+  color: var(--accent-gold);
+}
+
+/* Active indicator dot */
+.nav-link.active svg {
+  color: var(--text-primary);
+}

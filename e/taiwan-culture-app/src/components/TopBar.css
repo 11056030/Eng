@@ -1,0 +1,51 @@
+/* ===== TOP BAR ===== */
+.top-bar {
+  position: sticky;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 150;
+  background: var(--bg-glass);
+  backdrop-filter: blur(24px) saturate(1.2);
+  -webkit-backdrop-filter: blur(24px) saturate(1.2);
+  border-bottom: 1px solid var(--border-glass);
+}
+
+.top-bar-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: calc(var(--safe-top) + 14px) var(--page-px) 14px;
+  max-width: var(--content-max);
+  margin: 0 auto;
+  min-height: 60px;
+}
+
+.top-bar-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+}
+
+.icon-button-light {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--bg-elevated);
+  transition: all 0.2s ease;
+  color: var(--text-primary);
+}
+
+.icon-button-light:hover {
+  background: var(--border-glass);
+}
+
+.icon-button-light:active {
+  transform: scale(0.92);
+}

@@ -1,0 +1,59 @@
+.favorites-page {
+  animation: fadeUp 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.tab {
+  flex: 1;
+  padding: 12px 0;
+  text-align: center;
+  color: var(--text-secondary);
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border-bottom: 2px solid transparent;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.85rem;
+}
+
+.tab.active {
+  color: var(--text-primary);
+  border-bottom-color: var(--text-primary);
+}
+
+.fav-card {
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.fav-card:hover {
+  opacity: 0.7;
+}
+
+.fav-img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+.input-field {
+  width: 100%;
+  padding: 14px 0;
+  color: var(--text-primary);
+  border: none;
+  border-bottom: 1px solid var(--border-strong);
+  background: transparent;
+  outline: none;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.input-field:focus {
+  border-color: var(--text-primary);
+}
+
+.input-field::placeholder {
+  color: var(--text-secondary);
+  font-style: italic;
+  font-family: 'Playfair Display', serif;
+}

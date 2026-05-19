@@ -1,0 +1,42 @@
+.onboarding-overlay {
+  background: linear-gradient(to top, rgba(0,0,0,1) 0%, rgba(0,0,0,0.4) 50%, rgba(0,0,0,0) 100%);
+  z-index: 10;
+}
+
+.slide-indicator {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  transition: all 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.slide-indicator.active {
+  width: 32px;
+  border-radius: 4px;
+  background: #FFFFFF;
+}
+
+.bg-black {
+  background-color: #000000;
+}
+
+.text-white {
+  color: #FFFFFF;
+}
+
+.text-white\/70 {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.leading-tight {
+  line-height: 1.1;
+}
+
+.tracking-widest {
+  letter-spacing: 0.1em;
+}
+
+.mb-12 {
+  margin-bottom: 3rem;
+}
