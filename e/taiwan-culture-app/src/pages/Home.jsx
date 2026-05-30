@@ -19,25 +19,7 @@ export default function Home() {
   const [searchQuery, setSearchQuery] = useState('');
   const [isSearching, setIsSearching] = useState(false);
   const [selectedCategory, setSelectedCategory] = useState('all');
-  const [liveFoods, setLiveFoods] = useState([]);
-  const [isLoadingLive, setIsLoadingLive] = useState(false);
 
-  useEffect(() => {
-    // Fetch some real restaurants in Taipei for the home page
-    const fetchHomeData = async () => {
-      setIsLoadingLive(true);
-      const mockBounds = {
-        getSouth: () => 25.02,
-        getWest: () => 121.49,
-        getNorth: () => 25.06,
-        getEast: () => 121.53
-      };
-      const data = await fetchMapData(mockBounds);
-      setLiveFoods(data.slice(0, 10)); // Just show top 10
-      setIsLoadingLive(false);
-    };
-    fetchHomeData();
-  }, []);
 
   const categories = database.categories;
 
@@ -134,41 +116,7 @@ export default function Home() {
             </div>
           </section>
 
-          {/* ─── LIVE DISCOVERY ─── */}
-          <section className="featured-section">
-            <div className="section-header page-content">
-              <h2 className="section-title">
-                <span className="live-pulse"></span> Nearby Discoveries
-              </h2>
-              <button className="view-all" onClick={() => navigate('/map')}>
-                Explore on Map <ChevronRight size={12} />
-              </button>
-            </div>
-            
-            <div className="featured-scroll hide-scrollbar page-content">
-              {isLoadingLive ? (
-                [1, 2, 3].map(i => (
-                  <div key={i} className="feat-card skeleton" style={{ width: '220px', height: '140px', background: '#eee', borderRadius: '16px' }} />
-                ))
-              ) : (
-                liveFoods.map(food => (
-                  <article key={food.id} className="feat-card" onClick={() => handleFoodClick(food.id, food)}>
-                    <div className="feat-img-wrap">
-                      <img src={food.image} alt={food.name} className="feat-img" />
-                      <div className="feat-overlay" />
-                      <div className="feat-labels">
-                        <span className="feat-badge">
-                          <MapIcon size={10} /> {food.cityZh}
-                        </span>
-                        <h3 className="feat-name">{food.name}</h3>
-                        <p className="feat-zh">{food.nameZh}</p>
-                      </div>
-                    </div>
-                  </article>
-                ))
-              )}
-            </div>
-          </section>
+
 
           {/* ─── CATEGORIES ─── */}
           <section className="cats-section">

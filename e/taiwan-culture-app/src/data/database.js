@@ -89,7 +89,7 @@ export const database = {
         { "en": "Milk tea", "zh": "奶茶", "pinyin": "nǎi chá" }
       ],
       "sentences": [
-        { "en": "Half sugar and less ice, please.", "zh": "我要半糖少冰。", "pinyin": "Wǒ yào bàn táng shǎo bīng." },
+        { "en": "Half sugar and light ice, please.", "zh": "我要半糖微冰。", "pinyin": "Wǒ yào bàn táng wēi bīng." },
         { "en": "The boba is very chewy.", "zh": "這珍珠很Q。", "pinyin": "Zhè zhēn zhū hěn Q." }
       ]
     },
@@ -154,6 +154,27 @@ export const database = {
       "sentences": [
         { "en": "Watch out, it's hot inside!", "zh": "小心，裡面很燙！", "pinyin": "Xiǎo xīn, lǐ miàn hěn tàng!" },
         { "en": "Dip it in ginger and vinegar.", "zh": "沾一點薑絲和醋。", "pinyin": "Zhān yī diǎn jiāng sī hé cù." }
+      ]
+    },
+    {
+      "id": "f10",
+      "categoryId": "dessert",
+      "name": "50 Lan (Bubble Tea)",
+      "nameZh": "50嵐",
+      "pinyin": "50 Lán",
+      "description": "One of Taiwan's most iconic and beloved bubble tea chains.",
+      "descriptionZh": "台灣最知名、分店最密集的連鎖手搖飲料店之一，以品質穩定深受在地人喜愛。",
+      "image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAG1qT40lNVpNrQX7Iff2gn8m3G2JVan7BgPqwwRXQ4gE_n5YdvLcrXrQwJKfF6ISiNi28N1HaJHvI_ruIi2Zz9oOhVjzu2PRcsuSrHjFNQopVUkAY02e9emlMDNMZU1yxkxuwEtLA=s1360-w1360-h1020-rw",
+      "rating": "4.5",
+      "featured": false,
+      "vocab": [
+        { "en": "Boba", "zh": "波霸", "pinyin": "bō bà" },
+        { "en": "Macchiato", "zh": "瑪奇朵", "pinyin": "mǎ qí duǒ" },
+        { "en": "Oolong Tea", "zh": "烏龍茶", "pinyin": "wū lóng chá" }
+      ],
+      "sentences": [
+        { "en": "I would like a bubble milk tea.", "zh": "我要一杯珍珠奶茶。", "pinyin": "Wǒ yào yī bēi zhēn zhū nǎi chá." },
+        { "en": "Half sugar, light ice.", "zh": "半糖微冰。", "pinyin": "Bàn táng wēi bīng." }
       ]
     }
   ]

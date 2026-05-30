@@ -46,7 +46,7 @@ export const realInitialData = [
     city: "Taipei",
     cityZh: "台北",
     vocab: [{ en: "Bubble Tea", zh: "珍珠奶茶", pinyin: "zhēn zhū nǎi chá" }],
-    sentences: [{ en: "Half sugar, less ice.", zh: "半糖少冰。", pinyin: "Bàn táng shǎo bīng." }]
+    sentences: [{ en: "Half sugar, light ice.", zh: "半糖微冰。", pinyin: "Bàn táng wēi bīng." }]
   },
   {
     id: "real-4",
@@ -87,7 +87,7 @@ export const realInitialData = [
     nameZh: "阜杭豆漿",
     description: "Taipei's most famous traditional breakfast. Famous for its thick Shao Bing and fresh soy milk.",
     descriptionZh: "台北最知名的傳統早餐店，以厚燒餅、蛋餅與香醇豆漿聞名，總是大排長龍。",
-    image: "/images/taiwan_breakfast.png",
+    image: "https://tiffany0118.tw/wp-content/uploads/20200611234229_78.jpg",
     rating: "4.7",
     lat: 25.0442,
     lng: 121.5248,
@@ -101,6 +101,31 @@ export const realInitialData = [
     sentences: [
       { en: "I'd like a thick clay oven roll with egg.", zh: "我要一份厚餅夾蛋。", pinyin: "Wǒ yào yī fèn hòu bǐng jiá dàn." },
       { en: "One bowl of sweet soy milk, please.", zh: "請給我一碗甜豆漿。", pinyin: "Qǐng gěi wǒ yī wǎn tián dòu jiāng." }
+    ]
+  },
+  {
+    id: "real-7",
+    categoryId: "dessert",
+    name: "50 Lan (Bubble Tea)",
+    nameZh: "50嵐",
+    description: "One of Taiwan's most iconic and beloved bubble tea chains.",
+    descriptionZh: "台灣最知名、分店最密集的連鎖手搖飲料店之一，以品質穩定深受在地人喜愛。",
+    image: "https://lh3.googleusercontent.com/gps-cs-s/APNQkAG1qT40lNVpNrQX7Iff2gn8m3G2JVan7BgPqwwRXQ4gE_n5YdvLcrXrQwJKfF6ISiNi28N1HaJHvI_ruIi2Zz9oOhVjzu2PRcsuSrHjFNQopVUkAY02e9emlMDNMZU1yxkxuwEtLA=s1360-w1360-h1020-rw",
+    rating: "4.5",
+    lat: 25.0446,
+    lng: 121.5235,
+    city: "Taipei",
+    cityZh: "台北",
+    address: "臺北市中正區忠孝東路一段11-1號",
+    googleMapsUrl: "https://www.google.com/maps?vet=10CAAQoqAOahcKEwjgtKrjyN2UAxUAAAAAHQAAAAAQBQ..i&pvq=CgwvZy8xMjR5ZDg1M3YiCwoFNTDltZAQAhgD&lqi=CgU1MOW1kCIDiAEBSPqokNaTgoCACFoQEAAQARgAGAEiBjUwIOW1kJIBGGljZV9jcmVhbV9hbmRfZHJpbmtfc2hvcA&fvr=1&cs=1&um=1&ie=UTF-8&fb=1&gl=tw&sa=X&ftid=0x3442a9777d455a7d:0x8afa848e22752b14",
+    vocab: [
+      { en: "Boba", zh: "波霸", pinyin: "bō bà" },
+      { en: "Macchiato", zh: "瑪奇朵", pinyin: "mǎ qí duǒ" },
+      { en: "Oolong Tea", zh: "烏龍茶", pinyin: "wū lóng chá" }
+    ],
+    sentences: [
+      { en: "I would like a bubble milk tea.", zh: "我要一杯珍珠奶茶。", pinyin: "Wǒ yào yī bēi zhēn zhū nǎi chá." },
+      { en: "Half sugar, light ice.", zh: "半糖微冰。", pinyin: "Bàn táng wēi bīng." }
     ]
   }
 ];

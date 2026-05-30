@@ -72,12 +72,14 @@ function getSmartContent(name, tags) {
 }
 
 export async function fetchMapData(bounds) {
+  // Query strictly for Taiwanese cuisine or classic Taiwanese street food names
   const query = `
     [out:json][timeout:15];
     (
-      node["amenity"~"restaurant|cafe|fast_food|food_court|bakery"](${bounds.getSouth()},${bounds.getWest()},${bounds.getNorth()},${bounds.getEast()});
+      node["cuisine"~"taiwanese|noodle|bubble_tea|dumpling|street_vendor|hotpot|bao"](${bounds.getSouth()},${bounds.getWest()},${bounds.getNorth()},${bounds.getEast()});
+      node["name"~"滷肉飯|魯肉飯|臭豆腐|牛肉麵|小籠包|蚵仔煎|珍珠奶茶|肉圓|豆漿|鹽酥雞|雞排|麵線|豆花|刈包|肉羹"](${bounds.getSouth()},${bounds.getWest()},${bounds.getNorth()},${bounds.getEast()});
     );
-    out body 100;
+    out body 40;
   `;
   
   try {

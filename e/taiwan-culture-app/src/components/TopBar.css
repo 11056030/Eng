@@ -16,8 +16,7 @@
   justify-content: space-between;
   align-items: center;
   padding: calc(var(--safe-top) + 14px) var(--page-px) 14px;
-  max-width: var(--content-max);
-  margin: 0 auto;
+  width: 100%;
   min-height: 60px;
 }
 
